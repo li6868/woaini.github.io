@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>给老婆的检讨书 ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #fce8e0 0%, #ffd9cc 100%);
+            min-height: 100vh;
+            padding: 24px 16px 40px;
+            font-family: system-ui, -apple-system, 'Segoe UI', 'Noto Sans', 'Helvetica Neue', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+        }
+
+        /* 主卡片 */
+        .paper {
+            max-width: 680px;
+            margin: 0 auto;
+            background: #fffef7;
+            border-radius: 48px 32px 48px 32px;
+            box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.25), 0 4px 12px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            transition: all 0.2s ease;
+        }
+
+        /* 头部装饰 */
+        .header {
+            background: #ffb7a5;
+            padding: 28px 24px 20px;
+            text-align: center;
+            color: #3e2a1f;
+            border-bottom: 3px dashed #ffddd3;
+        }
+
+        .header h1 {
+            font-size: 2.1rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .header h1 span {
+            background: #fff0e6;
+            padding: 0 12px;
+            border-radius: 80px;
+            font-size: 1.3rem;
+            line-height: 1.4;
+        }
+
+        .sub {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            background: rgba(255,240,230,0.7);
+            display: inline-block;
+            padding: 6px 18px;
+            border-radius: 60px;
+            margin-top: 10px;
+            font-weight: 500;
+        }
+
+        /* 正文区域 */
+        .content {
+            padding: 32px 28px 40px;
+        }
+
+        /* 称呼 */
+        .greeting {
+            font-size: 1.7rem;
+            font-weight: 600;
+            color: #c25d3a;
+            margin-bottom: 20px;
+            border-left: 6px solid #ffa07a;
+            padding-left: 18px;
+            letter-spacing: -0.3px;
+        }
+
+        /* 段落 */
+        p {
+            font-size: 1rem;
+            line-height: 1.65;
+            color: #2c2b28;
+            margin-bottom: 1.2rem;
+            text-align: justify;
+        }
+
+        .mistake-box {
+            background: #fff3ed;
+            border-radius: 28px;
+            padding: 18px 20px;
+            margin: 24px 0 20px;
+            border-left: 5px solid #e9855e;
+        }
+
+        .mistake-title {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: #bc5a34;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        .mistake-list {
+            list-style: none;
+            padding-left: 8px;
+        }
+
+        .mistake-list li {
+            margin-bottom: 16px;
+            font-size: 0.96rem;
+            line-height: 1.55;
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+
+        .mistake-list li strong {
+            color: #d45c2c;
+            min-width: 28px;
+            font-weight: 700;
+            font-size: 1.05rem;
+        }
+
+        .badge {
+            background: #ffe0d4;
+            border-radius: 24px;
+            padding: 10px 18px;
+            font-size: 0.92rem;
+            margin: 18px 0;
+            color: #865d46;
+        }
+
+        .badge span {
+            font-weight: 700;
+            color: #bc4e26;
+        }
+
+        .fix-title {
+            font-weight: 800;
+            font-size: 1.25rem;
+            margin: 30px 0 15px 0;
+            color: #6f3e28;
+            border-bottom: 2px solid #ffe1d4;
+            padding-bottom: 6px;
+        }
+
+        .fix-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin: 20px 0 28px;
+        }
+
+        .fix-item {
+            background: #fef5e8;
+            border-radius: 60px;
+            padding: 12px 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+        }
+
+        .fix-num {
+            background-color: #ffa07a;
+            color: white;
+            width: 26px;
+            height: 26px;
+            border-radius: 30px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.8rem;
+        }
+
+        .mosquito {
+            background: #e8f0e6;
+            border-radius: 30px;
+            padding: 14px 20px;
+            margin: 18px 0 24px;
+            color: #3a5a36;
+            border-left: 6px solid #73a56c;
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px dashed #ffcfbf;
+            font-size: 1rem;
+            font-weight: 500;
+            color: #a6684b;
+        }
+
+        .heart {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 1.5rem;
+            letter-spacing: 5px;
+            color: #e37858;
+        }
+
+        footer {
+            font-size: 0.75rem;
+            text-align: center;
+            color: #b98871;
+            margin-top: 18px;
+            padding-bottom: 12px;
+        }
+
+        @media (max-width: 500px) {
+            .content {
+                padding: 24px 18px 32px;
+            }
+            .fix-item {
+                padding: 10px 16px;
+                font-size: 0.88rem;
+            }
+            .header h1 {
+                font-size: 1.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper">
+    <div class="header">
+        <h1>
+            📝 检 讨 书
+            <span>❤️</span>
+        </h1>
+        <div class="sub">📌 字字真心 · 说到做到</div>
+    </div>
+    <div class="content">
+        <div class="greeting">老婆：</div>
+        <p>你要我写500字检讨，写清楚我哪里错了、怎么改正，昨晚上我看到你快两点了还给我发信息 我没有回复你是因为 我回了你到时候更加晚了，我认真想了一晚上，把我们的聊天记录从头看到尾，对不起，让你难过了一整晚，也让你失望了那么多次。</p>
+
+        <div class="mistake-box">
+            <div class="mistake-title">⚠️ 今天错了这四个地方</div>
+            <ul class="mistake-list">
+                <li><strong>①</strong> 永远在跟你讲道理，而不是在乎你的感受。你说异地恋没有安全感，我只知道反复说“只能周五回来”，却看不到你想要的其实是“我在乎你”。你把委屈说给我听，我却只觉得你在跟我吵架，然后开始辩解、推卸责任。这让你觉得我避重就轻、冷漠、不包容。你说得对，我从来没有站在你的角度想过你有多难。</li>
+                <li><strong>②</strong> 我说了最伤你心的话，还觉得自己有理。这些话现在想起来，我自己都想打我自己。你从来没有做过任何对不起我的事，放假就在家带孩子，不和别人搞暧昧。我凭什么这么说你？就因为我自己的不安和焦虑，我就把刀往你心上捅。你问我“我做了什么让你这么说我”，我一个字的理由都说不出来。是我错了。</li>
+                <li><strong>③</strong> 我总是在逃避。你说那么多，我就只会叹气、说“没办法”、说“我脑子有病”，要么就是“对不起”。这不是认错，这是在让你闭嘴。真正的认错是听进去你的每一句话，然后去改。我却让你觉得我在敷衍、在冷暴力。</li>
+                <li><strong>④</strong> 连蚊子咬了涂口水这种敷衍又不卫生的话都说得出口。你说得对，口水止痒是陋习，又恶心又不卫生。我当时随口一说，根本没考虑你的感受。</li>
+            </ul>
+        </div>
+
+        <div class="badge">
+            💬 老婆，你说我在消磨你对我的感情，现在我真的懂了。你哭的时候、生气的时候，我最应该抱住你而不是争论对错。我全记在心里了。
+        </div>
+
+        <div class="fix-title">✊ 以后我怎么改 —— 四项承诺</div>
+        <div class="fix-list">
+            <div class="fix-item"><span class="fix-num">1</span> 吵架的时候，我先听你说完，不打断、不反驳、不急着解释。至少安静听完10分钟再开口。</div>
+            <div class="fix-item"><span class="fix-num">2</span> 永远不再说任何怀疑你、伤害你的话。我相信你，就再也不拿人品、出轨这种话戳你心窝。</div>
+            <div class="fix-item"><span class="fix-num">3</span> 你生气的时候，我先问你“老婆你想要我怎么做”，而不是讲道理、逼你体谅我。</div>
+            <div class="fix-item"><span class="fix-num">4</span> 每天主动关心你，不让你觉得我在冷暴力。主动分享、主动服软，再也不逃避问题。</div>
+        </div>
+
+        <div class="mosquito">
+            🦟 <strong>“蚊子涂口水”的单独反思：</strong> 你说的完全正确，口水止痒是陋习，又脏又不科学。我当时随口一说，根本没上心。以后你被蚊子咬了，我马上去拿药膏、花露水，认真给你涂好，绝对不再开这种不走心的玩笑。你的每一句不舒服，我都会认真对待
+        </div>
+
+        <p>老婆，你说我“总在消磨你对我的感情”，这句话像针一样扎在我心里。你给我太多包容和服软的机会，我却一次次说气话、讲歪理。从今天起，我不会再让“对不起”三个字变成敷衍。这份检讨是第一个开始，以后你看我怎么做</p>
+        <p>你一直问我退票了没，我就知道你舍不得。我也舍不得，谢谢你还在给我机会。这份检讨我写够600字了，但我欠你的远不止这些字。往后每一天，我都会努力让你感受到：你值得被好好偏爱</p>
+
+        <div class="signature">
+            爱你的笨蛋雄 <br>
+            <span style="font-size:0.85rem;">📅 2026年 · 用心改正每一天</span>
+        </div>
+        <div class="heart">
+            💖 老婆，我真的知道错了 💖
+        </div>
+    </div>
+    <footer>保证认真兑现 · 不会再让你难过了</footer>
+</div>
+</body>
+</html>
